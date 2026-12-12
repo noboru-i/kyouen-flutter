@@ -155,7 +155,10 @@ class WebTitlePage extends ConsumerWidget {
                 borderRadius: BorderRadius.all(Radius.circular(12)),
               ),
             ),
-            child: Text(AppLocalizations.of(context)!.createStage),
+            child: Text(
+              AppLocalizations.of(context)!.createStage,
+              semanticsIdentifier: 'open-stage-editor',
+            ),
           ),
 
           const SizedBox(height: 12),

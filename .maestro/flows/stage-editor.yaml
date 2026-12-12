@@ -1,0 +1,19 @@
+# このサブフローは起動せず、呼び出し元のセッションを操作する。
+appId: kyouen.shared.stage-editor
+---
+- extendedWaitUntil:
+    visible:
+      id: open-stage-editor
+    timeout: 30000
+- tapOn:
+    id: open-stage-editor
+- assertVisible:
+    id: stage-editor-cell-0
+- tapOn:
+    id: stage-editor-cell-0
+- assertVisible:
+    id: stage-editor-undo
+- tapOn:
+    id: stage-editor-undo
+- assertVisible:
+    id: stage-editor-cell-0

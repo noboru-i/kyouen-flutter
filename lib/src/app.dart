@@ -75,6 +75,10 @@ class _MyAppState extends ConsumerState<MyApp> {
         await AppTrackingTransparency.requestTrackingAuthorization();
       }
     }
+    // UIスモークテストではOSのATTを残し、外部サービスの同意・登録には依存しない。
+    if (const bool.fromEnvironment('MAESTRO_TEST')) {
+      return;
+    }
     // 2. UMP同意: ATTの結果を参照して広告・Analytics同意を取得する
     await ref.read(consentServiceProvider).requestConsent();
     // 3. PUSH通知: 広告同意とは独立しており、最後に確認する

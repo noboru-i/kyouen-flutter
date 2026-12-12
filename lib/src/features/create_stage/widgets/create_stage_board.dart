@@ -30,12 +30,15 @@ class CreateStageBoard extends StatelessWidget {
             crossAxisCount: size,
             children: [
               for (final (index, char) in stage.split('').indexed)
-                GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onTap: onTap != null ? () => onTap!(index) : null,
-                  child: StoneWidget(
-                    state: StoneState.fromString(char),
-                    key: ValueKey(index),
+                Semantics(
+                  identifier: 'stage-editor-cell-$index',
+                  child: GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: onTap != null ? () => onTap!(index) : null,
+                    child: StoneWidget(
+                      state: StoneState.fromString(char),
+                      key: ValueKey(index),
+                    ),
                   ),
                 ),
             ],
