@@ -174,6 +174,7 @@ class TitlePage extends ConsumerWidget {
                                 ),
                                 child: Text(
                                   AppLocalizations.of(context)!.createStage,
+                                  semanticsIdentifier: 'open-stage-editor',
                                   style: const TextStyle(
                                     fontSize: 16,
                                     fontWeight: FontWeight.w600,

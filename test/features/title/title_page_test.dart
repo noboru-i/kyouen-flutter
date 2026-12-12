@@ -84,6 +84,7 @@ void main() {
       // Verify that the main UI elements are present
       expect(find.text('スタート'), findsOneWidget);
       expect(find.text('ログイン'), findsOneWidget);
+      expect(find.bySemanticsIdentifier('open-stage-editor'), findsOneWidget);
     });
 
     testWidgets('should show loading state initially', (

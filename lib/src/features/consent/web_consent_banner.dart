@@ -115,6 +115,7 @@ class _ConsentBannerBar extends StatelessWidget {
                   onPressed: onReject,
                   child: Text(
                     l10n.consentReject,
+                    semanticsIdentifier: 'reject-web-consent',
                     style: const TextStyle(color: Colors.white54),
                   ),
                 ),

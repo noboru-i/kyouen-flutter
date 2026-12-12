@@ -171,7 +171,10 @@ class _CreateStageToolbar extends StatelessWidget {
         OutlinedButton(
           onPressed: canUndo ? onUndo : null,
           style: _buttonStyle(),
-          child: Text(AppLocalizations.of(context)!.undo),
+          child: Text(
+            AppLocalizations.of(context)!.undo,
+            semanticsIdentifier: 'stage-editor-undo',
+          ),
         ),
         const SizedBox(width: 8),
         OutlinedButton(

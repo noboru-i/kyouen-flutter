@@ -1,0 +1,6 @@
+appId: ${APP_ID}
+---
+- launchApp:
+    permissions:
+      all: deny
+- runFlow: flows/stage-editor.yaml

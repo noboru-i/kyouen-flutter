@@ -1,0 +1,13 @@
+appId: ${APP_ID}
+---
+# ATTが未設定の専用Simulatorで、先に simctl launch で起動する。
+# launchApp は権限を事前設定するため、このフローでは使用しない。
+- extendedWaitUntil:
+    visible:
+      id: kTCCServiceUserTracking-allow-button
+    timeout: 15000
+- tapOn:
+    id: kTCCServiceUserTracking-allow-button
+- assertNotVisible:
+    id: kTCCServiceUserTracking-allow-button
+- runFlow: flows/stage-editor.yaml

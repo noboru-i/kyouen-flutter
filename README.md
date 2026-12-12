@@ -59,6 +59,10 @@ dart run sqflite_common_ffi_web:setup
 flutter build web --no-tree-shake-icons
 ```
 
+## MaestroによるE2Eテスト
+
+iOS Simulator・Android Emulator・Chromiumで、タイトルからステージ作成画面を開き、盤面を操作するスモークテストを共有します。セットアップと実行方法は [Maestroの手順](./.maestro/README.md) を参照してください。
+
 ## 技術スタック
 
 - **フレームワーク**: Flutter (Mobile & Web対応)
