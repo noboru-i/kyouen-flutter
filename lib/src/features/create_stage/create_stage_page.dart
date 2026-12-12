@@ -62,7 +62,7 @@ class _CreateStagePageState extends ConsumerState<CreateStagePage> {
                     transitionBuilder: (child, animation) {
                       return SizeTransition(
                         sizeFactor: animation,
-                        axisAlignment: -1,
+                        alignment: AlignmentDirectional.topStart,
                         child: FadeTransition(opacity: animation, child: child),
                       );
                     },
