@@ -10,6 +10,18 @@
 
 詳細な開発コマンドやアーキテクチャについては、[CLAUDE.md](./CLAUDE.md)を参照してください。
 
+### Flutter SDK
+
+ローカル開発とGitHub Actions（CI・配布）で使うFlutter SDKのバージョンは [`.fvmrc`](./.fvmrc) で指定します。Flutterを更新するときは、このファイルのバージョンを変更してください。
+
+miseを使う場合は、リポジトリのルートで次を実行してください。すでにFlutterのバージョンファイルを有効にしていれば、最初の行は不要です。
+
+```bash
+mise settings add idiomatic_version_file_enable_tools flutter
+mise install flutter
+mise exec -- flutter --version
+```
+
 ### Claude Code スキルのセットアップ
 
 以下のスキルはgitignore対象のため、別PCでセットアップする際は個別にインストールが必要です。
