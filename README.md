@@ -12,7 +12,7 @@
 
 ### Flutter SDK
 
-ローカル開発で使うFlutter SDKのバージョンは [`.fvmrc`](./.fvmrc) で指定します。バージョンを変更する場合は、依存関係の解決とCIが参照する `pubspec.yaml` の `environment.flutter` も合わせて更新してください。
+ローカル開発とGitHub Actions（CI・配布）で使うFlutter SDKのバージョンは [`.fvmrc`](./.fvmrc) で指定します。Flutterを更新するときは、このファイルのバージョンを変更してください。
 
 miseを使う場合は、リポジトリのルートで次を実行してください。すでにFlutterのバージョンファイルを有効にしていれば、最初の行は不要です。
 
