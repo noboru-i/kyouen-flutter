@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
 import 'package:kyouen_flutter/src/features/account/account_page.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AccountButton extends StatelessWidget {
   const AccountButton({

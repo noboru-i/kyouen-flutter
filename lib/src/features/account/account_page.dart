@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kyouen_flutter/src/data/analytics/analytics_service.dart';
 import 'package:kyouen_flutter/src/data/repository/stage_repository.dart';
@@ -9,6 +8,7 @@ import 'package:kyouen_flutter/src/features/account/account_service.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
 import 'package:kyouen_flutter/src/widgets/common/background_widget.dart';
 import 'package:kyouen_flutter/src/widgets/theme/app_theme.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AccountPage extends ConsumerWidget {
   const AccountPage({super.key});
@@ -262,7 +262,6 @@ class _LogoutView extends ConsumerWidget {
   }
 
   Future<void> _syncStages(BuildContext context, WidgetRef ref) async {
-    // ignore: unawaited_futures
     showDialog<void>(
       context: context,
       barrierDismissible: false,
@@ -340,7 +339,6 @@ class _LogoutView extends ConsumerWidget {
 
   Future<void> _deleteAccount(BuildContext context, WidgetRef ref) async {
     try {
-      // ignore: unawaited_futures
       showDialog<void>(
         context: context,
         barrierDismissible: false,

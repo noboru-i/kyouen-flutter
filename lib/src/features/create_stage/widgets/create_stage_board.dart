@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:kyouen/kyouen.dart';
 import 'package:kyouen_flutter/src/features/stage/stage_service.dart';
 import 'package:kyouen_flutter/src/widgets/common/board_card_widget.dart';
 import 'package:kyouen_flutter/src/widgets/common/kyouen_answer_overlay_widget.dart';
 import 'package:kyouen_flutter/src/widgets/common/stone_widget.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CreateStageBoard extends StatelessWidget {
   const CreateStageBoard({

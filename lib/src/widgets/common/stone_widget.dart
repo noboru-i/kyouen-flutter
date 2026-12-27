@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:kyouen_flutter/src/features/stage/stage_service.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StoneWidget extends StatelessWidget {
   const StoneWidget({required this.state, super.key});

@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:kyouen_flutter/src/data/ads/ad_config.dart';
+import 'package:material_ui/material_ui.dart';
 
 class BannerAdWidget extends StatefulWidget {
   const BannerAdWidget({super.key});

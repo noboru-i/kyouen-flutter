@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kyouen_flutter/src/data/analytics/analytics_service.dart';
 import 'package:kyouen_flutter/src/data/repository/stage_repository.dart';
@@ -16,6 +15,7 @@ import 'package:kyouen_flutter/src/widgets/common/hint_highlight_overlay.dart';
 import 'package:kyouen_flutter/src/widgets/common/kyouen_answer_overlay_widget.dart';
 import 'package:kyouen_flutter/src/widgets/common/kyouen_success_dialog.dart';
 import 'package:kyouen_flutter/src/widgets/common/stage_select_dialog.dart';
+import 'package:material_ui/material_ui.dart';
 
 class _IsNavigatingNotifier extends Notifier<bool> {
   @override

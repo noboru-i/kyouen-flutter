@@ -1,6 +1,5 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:kyouen_flutter/src/data/repository/stage_repository.dart';
@@ -13,6 +12,7 @@ import 'package:kyouen_flutter/src/features/title/total_stage_count_provider.dar
 import 'package:kyouen_flutter/src/features/title/views/account_button.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
 import 'package:kyouen_flutter/src/widgets/common/stage_select_dialog.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _kBgTop = Color(0xFF1C2334);
 const _kBgBottom = Color(0xFF0D1117);
