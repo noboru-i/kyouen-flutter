@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:kyouen_flutter/src/data/repository/stage_repository.dart';
 import 'package:kyouen_flutter/src/features/title/native_title_page.dart';
 import 'package:kyouen_flutter/src/features/title/total_stage_count_provider.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 // totalStageCountProvider のモック（常に 10 を返す）
 class MockTotalStageCount extends TotalStageCount {
@@ -49,7 +49,7 @@ void main() {
       final container = ProviderContainer(
         overrides: [
           stageRepositoryProvider.overrideWith(
-            (ref) => Future.value(MockStageRepository()),
+            (ref) => Future.syncValue(MockStageRepository()),
           ),
           totalStageCountProvider.overrideWith(MockTotalStageCount.new),
         ],
@@ -92,7 +92,7 @@ void main() {
       final container = ProviderContainer(
         overrides: [
           stageRepositoryProvider.overrideWith(
-            (ref) => Future.value(MockStageRepository()),
+            (ref) => Future.syncValue(MockStageRepository()),
           ),
           totalStageCountProvider.overrideWith(MockTotalStageCount.new),
         ],

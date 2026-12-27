@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kyouen_flutter/src/data/analytics/analytics_service.dart';
 import 'package:kyouen_flutter/src/features/consent/web_storage.dart'
     if (dart.library.js_interop) 'package:kyouen_flutter/src/features/consent/web_storage_web.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _storageKey = 'consent_choice_v1';
 

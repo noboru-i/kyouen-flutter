@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kyouen_flutter/src/features/create_stage/create_stage_service.dart';
 import 'package:kyouen_flutter/src/features/create_stage/widgets/create_stage_board.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
 import 'package:kyouen_flutter/src/widgets/common/background_widget.dart';
 import 'package:kyouen_flutter/src/widgets/theme/app_theme.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CreateStagePage extends ConsumerStatefulWidget {
   const CreateStagePage({super.key});

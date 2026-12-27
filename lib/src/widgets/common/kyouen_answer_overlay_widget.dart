@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
 import 'package:kyouen/kyouen.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _kAccent = Color(0xFFFF6B35);
 

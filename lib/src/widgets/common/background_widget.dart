@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// アプリ全体で共通のダークグラデーション背景。
 /// サブページ (アカウント・オプション・ステージ等) で使用する装飾円なし版。

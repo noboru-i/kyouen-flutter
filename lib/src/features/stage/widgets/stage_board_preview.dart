@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/widget_previews.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:kyouen_flutter/src/data/api/entity/stage_response.dart';
 import 'package:kyouen_flutter/src/features/stage/widgets/stage_board.dart';
+import 'package:material_ui/material_ui.dart';
 
 Widget providerScopeWrapper(Widget child) => ProviderScope(child: child);
 

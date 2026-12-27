@@ -2,11 +2,12 @@ import 'dart:async';
 
 import 'package:app_links/app_links.dart';
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:kyouen_flutter/src/config/environment.dart';
@@ -26,6 +27,7 @@ import 'package:kyouen_flutter/src/features/title/native_title_page.dart';
 import 'package:kyouen_flutter/src/features/title/web_title_page.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
 import 'package:kyouen_flutter/src/widgets/theme/app_theme.dart';
+import 'package:material_ui/material_ui.dart';
 
 final _navigatorKey = GlobalKey<NavigatorState>();
 
@@ -163,11 +165,9 @@ class _MyAppState extends ConsumerState<MyApp> {
 
   Future<void> _navigateToStage(int stageNo) async {
     await ref.read(currentStageNoProvider.notifier).setStageNo(stageNo);
-    unawaited(
-      _navigatorKey.currentState?.pushNamedAndRemoveUntil(
-        StagePage.routeName,
-        (route) => route.isFirst,
-      ),
+    _navigatorKey.currentState?.pushNamedAndRemoveUntil(
+      StagePage.routeName,
+      (route) => route.isFirst,
     );
   }
 

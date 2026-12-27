@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _kBoardGreenLight = Color(0xFF4CAF50);
 const _kBoardGreenDark = Color(0xFF2E7D32);

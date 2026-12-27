@@ -22,6 +22,20 @@ mise install flutter
 mise exec -- flutter --version
 ```
 
+Flutter 3.50.4にはDart 3.14.4が同梱されています。`pubspec.yaml` のDart下限はアプリの言語バージョンを指定するもので、ロック済みの依存関係にはDart 3.14以上が必要です。
+
+### iOS Simulatorでのビルド
+
+XcodeとiOS Simulatorのランタイムを用意し、開発用のFirebase設定（`lib/firebase_options.dart` と `.env.dev` の `IOS_BUNDLE_ID` に対応する `ios/Runner/GoogleService-Info.plist`）を配置します。CI用のDartモックだけではiOSのビルドに必要なplistは生成されません。設定ファイルはコミットしないでください。
+
+```sh
+mise exec -- flutter pub get --enforce-lockfile
+mise exec -- make gen
+mise exec -- flutter build ios --simulator --debug --dart-define-from-file=.env.dev
+```
+
+SimulatorではCrashlyticsのシンボル送信をスキップします。実機・配布用のビルドには従来どおりFlutterFire CLIが必要です。
+
 ### Claude Code スキルのセットアップ
 
 以下のスキルはgitignore対象のため、別PCでセットアップする際は個別にインストールが必要です。

@@ -5,18 +5,19 @@ publish_to: "none"
 version: 4.1.3+561
 
 environment:
-  sdk: ">=3.11.0 <4.0.0"
+  sdk: ">=3.12.0 <4.0.0"
 
 dependencies:
   app_links: ^7.1.1
   app_tracking_transparency: ^2.0.7
   chopper: ^8.6.0
-  firebase_analytics: ^12.4.2
-  firebase_auth: ^6.5.2
-  firebase_core: ^4.10.0
-  firebase_crashlytics: ^5.2.3
-  firebase_messaging: ^16.3.0
-  firebase_performance: ^0.11.4
+  cupertino_ui: ^1.1.8
+  firebase_analytics: ^13.2.0
+  firebase_auth: ^7.2.0
+  firebase_core: ^5.3.0
+  firebase_crashlytics: ^6.2.0
+  firebase_messaging: ^17.2.0
+  firebase_performance: ^0.12.3
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -25,12 +26,13 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
   freezed_annotation: ^3.1.0
-  google_mobile_ads: ^8.0.0
+  google_mobile_ads: ^9.3.0
   http: ^1.6.0
   intl: ^0.20.2
   json_annotation: ^4.12.0
   kyouen: ^0.0.2
   logger: ^2.7.0
+  material_ui: ^1.14.0
   package_info_plus: ^10.1.0
   path: ^1.9.1
   riverpod_annotation: ^4.0.2
@@ -46,7 +48,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  freezed: ^3.2.5
+  freezed: ^4.0.3
   image: ^4.9.1
   integration_test:
     sdk: flutter

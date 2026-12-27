@@ -293,7 +293,7 @@ class CurrentStage extends _$CurrentStage {
       error: (_, _) => 1,
     );
 
-    return ref.watch(fetchStageProvider(stageNo: currentStageNo).future);
+    return await ref.watch(fetchStageProvider(stageNo: currentStageNo).future);
   }
 
   void toggleSelect(int index) {

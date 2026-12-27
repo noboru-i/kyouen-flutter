@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:kyouen_flutter/src/data/repository/stage_repository.dart';
@@ -14,6 +13,7 @@ import 'package:kyouen_flutter/src/localization/app_localizations.dart';
 import 'package:kyouen_flutter/src/widgets/common/background_widget.dart';
 import 'package:kyouen_flutter/src/widgets/common/stage_select_dialog.dart';
 import 'package:kyouen_flutter/src/widgets/theme/app_theme.dart';
+import 'package:material_ui/material_ui.dart';
 
 class WebTitlePage extends ConsumerWidget {
   const WebTitlePage({super.key});

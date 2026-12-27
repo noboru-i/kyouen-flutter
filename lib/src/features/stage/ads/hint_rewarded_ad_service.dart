@@ -1,11 +1,11 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:kyouen_flutter/src/data/ads/ad_config.dart';
 import 'package:kyouen_flutter/src/data/analytics/analytics_service.dart';
 import 'package:kyouen_flutter/src/features/stage/stage_service.dart';
+import 'package:material_ui/material_ui.dart';
 
 class HintRewardedAdNotifier extends Notifier<bool> {
   RewardedAd? _ad;

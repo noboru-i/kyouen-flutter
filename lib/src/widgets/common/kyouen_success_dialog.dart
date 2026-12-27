@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:kyouen_flutter/src/localization/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _kAccent = Color(0xFFFF6B35);
 const _kSurface = Color(0xFF1E2A3A);

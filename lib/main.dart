@@ -4,12 +4,12 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:kyouen_flutter/firebase_options.dart';
 import 'package:kyouen_flutter/src/app.dart';
 import 'package:kyouen_flutter/src/features/stage/stage_service.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// バックグラウンド・終了状態でのFCMメッセージハンドラー
 /// トップレベル関数である必要がある

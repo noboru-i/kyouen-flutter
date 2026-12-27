@@ -23,13 +23,13 @@ Future<StageRepository> stageRepository(Ref ref) async {
 @riverpod
 Future<Set<int>> clearedStageNumbers(Ref ref) async {
   final repository = await ref.watch(stageRepositoryProvider.future);
-  return repository.getClearedStageNumbers();
+  return await repository.getClearedStageNumbers();
 }
 
 @riverpod
 Future<int> clearedStageCount(Ref ref) async {
   final repository = await ref.watch(stageRepositoryProvider.future);
-  return repository.getClearedCount();
+  return await repository.getClearedCount();
 }
 
 class StageRepository {
