@@ -182,18 +182,15 @@ class _CreateStageToolbar extends StatelessWidget {
       ],
     );
 
-    return SizedBox(
-      height: 40,
-      child: Row(
-        children: [
-          Expanded(
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: sizeSelector,
-            ),
-          ),
-          actions,
-        ],
+    return SafeArea(
+      top: false,
+      bottom: false,
+      child: Wrap(
+        alignment: WrapAlignment.spaceBetween,
+        crossAxisAlignment: WrapCrossAlignment.center,
+        spacing: 8,
+        runSpacing: 8,
+        children: [sizeSelector, actions],
       ),
     );
   }
