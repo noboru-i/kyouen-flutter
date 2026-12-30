@@ -75,3 +75,19 @@ runs:
             --platforms=android,ios,web \
             --yes
         fi
+
+    # flutterfire configure rewrites the phase. Keep its inputs and ordering.
+    - name: Restore the Runner Crashlytics script and verify archive paths
+      shell: bash
+      run: |
+        ruby -rxcodeproj <<'RUBY'
+        project = Xcodeproj::Project.open('ios/Runner.xcodeproj')
+        runner = project.targets.find { |target| target.name == 'Runner' }
+        phases = runner.shell_script_build_phases.select do |phase|
+          phase.name == 'FlutterFire: "flutterfire upload-crashlytics-symbols"'
+        end
+        abort 'Expected one Crashlytics build phase' unless phases.size == 1
+        phases.first.shell_script = '/bin/sh "$SRCROOT/scripts/upload_crashlytics.sh"'
+        project.save
+        RUBY
+        sh ios/scripts/test_crashlytics.sh
